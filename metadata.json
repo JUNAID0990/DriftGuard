@@ -1,0 +1,6 @@
+{
+  "name": "DriftGuard AI",
+  "description": "Automated data drift detection and monitoring platform with statistical tests, alerts, distribution visualizations, and downloadable reports.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

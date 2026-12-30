@@ -1,0 +1,401 @@
+customer_age,annual_income,credit_score,account_tenure_months,monthly_spend,transactions_per_month,region,subscription_tier,payment_method
+62,58494,594,10,586.46,23,South,Plus,Bank Transfer
+45,64495,673,29,528.50,28,South,Enterprise,Digital Wallet
+41,91296,600,49,629.22,23,North,Enterprise,Digital Wallet
+42,111263,570,16,777.50,9,West,,Card
+61,50692,601,23,624.12,18,East,Plus,Bank Transfer
+58,76510,556,46,747.19,29,South,Standard,Card
+43,51200,646,21,943.54,26,South,Standard,Digital Wallet
+62,66181,701,16,574.20,8,West,Standard,Card
+50,98624,674,20,653.73,22,South,Enterprise,Card
+55,77600,569,40,765.15,28,East,Plus,Card
+,50024,683,37,357.18,9,North,Standard,Bank Transfer
+42,81028,680,57,410.75,14,East,Standard,Card
+50,89673,586,40,601.36,18,East,Enterprise,Card
+43,38508,568,36,619.32,22,South,Standard,Digital Wallet
+35,52259,671,20,535.18,24,West,Plus,Bank Transfer
+47,71852,605,40,897.21,16,West,Plus,Card
+55,57906,569,10,674.61,18,West,,Bank Transfer
+50,68945,560,12,836.32,17,East,Standard,Bank Transfer
+48,72414,607,34,645.70,22,South,Plus,Card
+66,,677,50,767.64,21,South,Standard,Card
+50,74667,740,30,496.12,12,North,Enterprise,Card
+62,47961,645,50,468.82,20,East,,Digital Wallet
+57,99871,727,36,606.58,22,East,Plus,Bank Transfer
+39,112348,627,35,701.82,21,South,Plus,Bank Transfer
+52,79607,676,65,643.71,26,South,Standard,Digital Wallet
+46,85728,637,40,528.50,17,West,Standard,Card
+40,63190,620,25,651.08,11,South,Standard,Card
+45,56712,615,46,823.59,28,North,Standard,Card
+57,66753,597,28,628.48,24,North,Standard,Digital Wallet
+55,62487,577,38,562.48,12,East,Standard,Digital Wallet
+56,73236,721,21,246.14,17,South,Plus,Digital Wallet
+45,64555,616,39,336.52,37,North,Enterprise,Bank Transfer
+52,48150,715,30,394.78,22,East,Enterprise,Card
+57,101206,667,24,562.42,10,North,Standard,Card
+42,77168,623,25,897.65,21,South,Plus,Digital Wallet
+39,76955,572,52,774.48,20,South,Plus,Card
+37,90010,647,15,789.30,24,North,Standard,Bank Transfer
+61,66582,619,38,581.87,16,North,Standard,Card
+48,54887,585,10,806.64,26,West,Standard,Digital Wallet
+53,78254,659,22,578.15,14,East,Plus,Digital Wallet
+54,73843,646,35,573.77,13,South,Standard,Digital Wallet
+40,72602,566,11,982.64,16,North,Plus,Card
+45,60570,702,35,479.64,22,East,Plus,Card
+49,86485,567,9,509.55,26,North,Enterprise,Digital Wallet
+45,105373,730,22,796.40,16,North,Enterprise,Card
+60,79068,702,48,827.08,9,East,Standard,Card
+50,54801,580,35,683.42,19,North,Standard,Card
+59,22000,635,32,721.93,21,West,Standard,Bank Transfer
+55,50187,602,13,658.40,17,East,Plus,Card
+47,73629,683,30,514.52,6,North,Standard,Bank Transfer
+57,91751,586,24,419.82,16,East,Standard,Bank Transfer
+62,84956,660,51,676.96,13,North,Standard,Card
+56,80348,657,24,466.72,32,South,Standard,Bank Transfer
+46,69103,635,20,724.26,5,North,Plus,Card
+57,56225,633,6,704.78,16,West,Standard,Card
+53,48595,572,49,622.58,28,North,Enterprise,Card
+53,74779,565,13,485.45,19,North,Plus,Card
+64,69443,563,60,695.84,19,South,Plus,Card
+57,72851,643,18,476.00,7,South,Standard,Card
+51,54745,633,40,689.45,20,West,Plus,Card
+47,66149,558,25,635.49,16,,Standard,Bank Transfer
+46,96039,718,22,584.11,25,North,Enterprise,Digital Wallet
+49,64683,637,35,580.15,23,North,Standard,Bank Transfer
+51,32545,554,12,778.10,18,North,Standard,Digital Wallet
+41,65997,636,20,532.76,25,South,Standard,Card
+43,56580,602,55,526.51,27,East,Standard,Digital Wallet
+51,88677,711,23,461.77,20,South,Standard,Card
+55,48907,656,13,661.55,12,South,Enterprise,Card
+50,58673,629,21,654.42,15,South,Standard,Digital Wallet
+51,80933,577,30,691.14,25,North,Plus,Card
+37,62327,598,43,433.43,21,North,Standard,Digital Wallet
+49,54155,711,25,802.22,18,North,Enterprise,Digital Wallet
+51,84488,679,13,691.81,23,North,Plus,Card
+43,82475,574,38,634.49,13,South,Plus,Digital Wallet
+40,73703,641,,567.78,23,East,Plus,Card
+32,50657,541,22,906.73,14,East,Standard,Card
+47,72161,614,52,665.38,21,South,Standard,Digital Wallet
+39,84544,608,22,565.77,18,West,Plus,Card
+60,39078,,12,718.25,10,East,Standard,Card
+50,65834,610,15,900.33,23,North,Standard,Card
+64,72130,495,43,645.61,16,East,Enterprise,Card
+58,78942,538,22,568.45,24,West,Plus,Card
+45,,623,26,722.39,30,West,Standard,Card
+65,66533,625,23,664.60,20,North,Enterprise,Card
+41,,619,,513.83,5,East,Plus,Bank Transfer
+59,31537,692,14,699.36,21,North,Plus,Digital Wallet
+46,69118,636,5,753.77,21,West,Standard,Digital Wallet
+43,91549,544,35,642.98,10,North,Standard,Card
+55,77964,568,32,493.70,11,North,Standard,Bank Transfer
+48,82941,582,34,586.69,7,West,Standard,Card
+59,39292,629,12,597.21,22,South,Standard,Bank Transfer
+42,75457,640,25,398.50,26,South,Enterprise,
+44,53403,614,22,701.94,27,North,Standard,Bank Transfer
+43,86003,678,23,676.69,22,North,Standard,Digital Wallet
+46,25847,594,58,680.41,14,South,Plus,Card
+47,75698,622,1,551.89,17,North,Standard,Bank Transfer
+49,22000,,27,405.52,11,North,Enterprise,Card
+54,94702,603,,590.96,18,North,Standard,Card
+70,51521,666,15,578.78,21,South,Standard,Card
+46,66444,694,39,746.10,13,East,Standard,Card
+42,38772,620,33,659.63,14,North,Enterprise,Bank Transfer
+61,66524,664,47,643.87,16,East,Standard,Card
+44,97641,683,22,819.69,25,South,Standard,Card
+54,33910,689,1,710.15,26,East,Standard,Card
+58,110033,598,14,390.82,18,North,Standard,Bank Transfer
+55,,652,23,401.89,18,South,Plus,Card
+54,62045,588,50,546.24,24,West,Standard,Card
+53,59416,675,25,462.38,11,East,Standard,Card
+51,67257,716,49,669.85,18,South,Plus,Card
+47,75778,670,34,500.15,17,South,Plus,Bank Transfer
+51,81252,538,22,563.70,17,West,Enterprise,Digital Wallet
+41,45666,595,25,768.17,16,East,Enterprise,Digital Wallet
+54,73161,606,31,726.68,28,North,Standard,Card
+41,95561,586,23,752.10,19,West,Standard,Digital Wallet
+41,39634,601,28,569.83,12,North,Standard,Card
+53,77745,594,3,583.77,21,West,Enterprise,Card
+52,64735,644,12,545.52,14,West,Standard,Card
+58,85343,689,,832.23,24,West,Standard,Bank Transfer
+60,82548,622,21,656.94,22,South,Standard,Bank Transfer
+47,90842,593,48,683.33,13,East,Plus,Bank Transfer
+42,50728,703,44,535.31,24,East,Plus,Card
+62,64791,501,37,730.22,41,West,Standard,Card
+51,73947,622,25,599.23,19,North,Plus,Card
+36,66688,620,35,521.81,9,West,Standard,Digital Wallet
+52,85623,580,23,671.06,29,East,Enterprise,Digital Wallet
+52,70466,628,29,1012.21,23,South,Plus,Card
+65,83749,611,30,439.39,11,West,Standard,Card
+46,75523,649,18,710.51,11,South,Plus,Digital Wallet
+37,100819,568,13,521.02,14,West,Standard,Digital Wallet
+45,75268,672,29,865.53,14,South,Standard,Bank Transfer
+55,67746,673,31,704.87,11,West,Plus,Card
+56,55084,503,32,682.05,19,East,Standard,Card
+48,68034,632,26,623.48,26,South,Standard,Card
+37,66700,643,35,899.64,14,North,,Card
+57,59627,615,30,430.25,25,,Plus,Card
+53,100531,713,24,546.87,7,North,Standard,Digital Wallet
+53,64028,739,20,,,North,Plus,Card
+45,49841,647,18,702.09,18,East,Enterprise,Bank Transfer
+47,55757,601,28,770.74,20,East,Plus,Bank Transfer
+51,68908,554,44,605.97,22,South,Standard,Card
+44,55902,674,32,664.19,14,North,Plus,Bank Transfer
+49,77478,579,42,631.35,19,North,Standard,Card
+42,74975,602,31,678.43,27,East,Enterprise,Bank Transfer
+51,79185,577,47,,13,South,Plus,Card
+45,35333,626,19,654.76,11,North,Standard,Card
+61,48455,678,53,578.74,22,South,Standard,Digital Wallet
+47,73513,612,25,838.73,29,North,Standard,Card
+51,49125,599,14,867.46,7,South,Standard,Card
+54,60641,646,17,410.08,23,North,Standard,Card
+55,68318,699,41,816.63,18,South,Plus,Card
+52,61395,687,18,566.91,15,South,Plus,Card
+61,81744,718,46,908.46,10,South,Plus,Card
+55,63620,737,25,725.24,12,West,Plus,Card
+70,55238,568,39,654.42,23,North,Plus,Digital Wallet
+49,66001,503,50,611.16,15,South,Standard,Bank Transfer
+51,85638,592,28,621.88,21,South,Standard,Card
+40,85935,633,36,518.23,21,North,Standard,Card
+58,75096,624,35,695.97,13,East,Plus,Card
+57,67557,662,21,621.14,22,North,Standard,Digital Wallet
+38,82177,623,28,455.33,18,East,Standard,Card
+49,80117,751,12,714.33,20,East,Standard,Card
+38,96842,565,29,531.38,27,South,Standard,Digital Wallet
+40,64011,553,20,544.05,23,South,Plus,Card
+36,102468,577,24,753.80,14,South,Plus,Digital Wallet
+48,91409,585,23,562.44,,North,Standard,Card
+49,64740,642,9,766.22,15,North,Standard,Card
+39,57897,652,34,592.92,13,North,Standard,Card
+51,64917,744,27,634.50,6,East,Plus,Digital Wallet
+54,52488,595,10,650.80,21,West,Standard,Card
+52,86108,699,18,368.52,20,South,Standard,Card
+39,87596,677,,703.97,19,South,,Digital Wallet
+53,52214,723,23,729.35,20,West,Plus,Card
+49,57591,700,41,755.51,20,South,Standard,Card
+39,82755,648,17,433.42,10,East,Enterprise,Bank Transfer
+71,84739,580,14,463.41,16,East,Standard,Card
+62,91871,682,28,605.78,26,South,Standard,Bank Transfer
+47,74967,636,18,709.28,23,East,Standard,Bank Transfer
+40,62922,655,41,493.77,27,East,Plus,Card
+53,57782,604,3,839.65,11,West,Standard,Bank Transfer
+50,51017,611,34,668.71,,West,Standard,Card
+62,99230,704,21,558.47,27,North,Enterprise,Digital Wallet
+48,82239,615,44,606.58,19,South,Standard,Digital Wallet
+61,84600,,31,489.20,21,East,Standard,Digital Wallet
+58,39698,680,29,665.82,21,East,Standard,Card
+52,58632,736,33,477.60,24,East,Standard,Card
+44,83053,648,8,757.06,7,East,Standard,Card
+37,65642,625,34,675.18,10,South,Standard,Bank Transfer
+69,59558,662,35,468.34,15,South,Standard,Card
+50,52076,692,38,817.76,5,North,Plus,Card
+42,56499,617,20,593.67,22,North,Standard,Digital Wallet
+64,44999,623,30,445.39,19,North,Standard,Card
+52,58169,616,33,687.31,18,West,Plus,Bank Transfer
+36,78309,589,42,676.31,19,North,Enterprise,Card
+50,60210,673,1,516.56,14,North,Standard,Card
+53,73664,572,37,882.52,15,East,Plus,Bank Transfer
+41,57107,604,40,680.89,19,West,Standard,Bank Transfer
+44,86471,681,39,665.20,22,South,Plus,Card
+51,51910,624,37,483.40,15,South,Enterprise,Bank Transfer
+37,69638,627,25,595.88,1,East,Plus,Bank Transfer
+38,79230,610,30,587.68,12,North,Standard,Card
+43,65883,750,37,665.07,26,East,Plus,Card
+49,37544,722,40,714.33,19,South,Plus,Digital Wallet
+50,72511,726,33,521.60,14,East,Standard,Card
+32,72010,678,26,528.33,15,South,Plus,Card
+58,59129,590,35,690.26,20,West,Standard,Card
+50,55740,,66,368.25,9,South,Plus,Bank Transfer
+48,67429,618,23,522.73,15,North,Enterprise,Card
+58,42449,546,27,621.48,18,North,Standard,Bank Transfer
+64,98249,575,43,758.84,13,West,Plus,Bank Transfer
+52,81575,636,35,487.62,9,North,Standard,Card
+73,64298,473,24,643.83,7,South,Standard,Card
+32,88215,574,25,670.41,18,South,Standard,Card
+67,78017,613,33,476.77,21,South,Enterprise,Bank Transfer
+48,51743,567,24,651.89,24,South,Enterprise,Bank Transfer
+51,77742,592,52,645.71,5,East,Standard,Bank Transfer
+46,67275,643,49,721.73,18,North,Standard,
+55,56968,576,26,679.57,25,North,Plus,Card
+57,93765,585,30,754.69,20,North,Plus,Digital Wallet
+66,73600,614,28,582.49,25,East,Plus,Digital Wallet
+58,31014,677,17,830.00,23,,Plus,Digital Wallet
+60,50725,650,17,511.18,18,North,Plus,Bank Transfer
+59,64830,629,30,873.65,22,West,Standard,Bank Transfer
+41,61424,566,31,736.92,25,North,Standard,Digital Wallet
+54,85690,732,32,524.99,23,South,Standard,Digital Wallet
+35,108883,628,32,635.41,22,West,Standard,Digital Wallet
+49,51615,579,32,419.84,6,North,Standard,Digital Wallet
+42,47990,596,30,455.87,21,South,Plus,Digital Wallet
+54,57848,516,45,643.49,30,North,Standard,Digital Wallet
+60,61015,552,23,594.53,18,South,Standard,Bank Transfer
+45,83658,684,24,607.25,,North,Standard,Card
+36,66897,693,11,490.37,18,West,Plus,Card
+55,76979,528,33,770.40,26,East,Plus,Card
+34,75780,635,14,604.70,17,North,Standard,Card
+43,59410,584,13,708.43,18,East,Plus,Digital Wallet
+63,43831,534,13,714.56,28,North,Standard,Bank Transfer
+32,53459,635,6,687.22,21,East,Standard,Card
+60,59519,644,23,749.91,19,North,Standard,
+58,86365,617,14,745.79,2,North,Standard,Card
+56,106439,578,37,634.37,21,West,Enterprise,Card
+50,55007,640,39,832.73,14,West,Plus,Digital Wallet
+45,59579,651,20,736.72,24,West,Standard,Digital Wallet
+57,72437,626,18,621.13,8,East,Standard,Card
+66,79369,656,30,425.96,18,West,Standard,Card
+46,66208,570,40,777.73,,South,Enterprise,Card
+66,98247,636,34,632.69,25,North,Standard,Digital Wallet
+63,89774,586,14,445.20,6,West,Standard,Card
+49,72435,593,28,897.64,19,North,Standard,Card
+63,81148,667,24,824.01,14,East,Plus,Digital Wallet
+55,37971,591,33,532.76,14,West,Standard,Digital Wallet
+48,60056,616,25,625.77,20,East,Plus,
+41,73660,673,22,474.03,13,West,Plus,Card
+58,45807,713,14,647.23,15,North,Enterprise,Card
+41,74627,693,40,501.09,30,East,Standard,Card
+46,78744,706,35,511.22,23,South,Enterprise,Card
+49,66423,571,33,584.46,25,North,,Digital Wallet
+54,79835,638,44,641.59,16,North,Standard,Card
+46,85904,549,31,846.58,29,West,Standard,Card
+51,72257,592,14,659.50,22,East,Plus,Card
+58,63603,626,30,802.49,8,West,Enterprise,Card
+43,69205,607,21,503.65,25,West,Standard,Card
+44,66717,702,15,526.72,22,South,Plus,Bank Transfer
+43,81914,635,42,657.81,22,North,Standard,Card
+48,60355,558,19,412.65,16,East,Standard,Card
+47,51703,708,50,575.90,21,West,Plus,Card
+32,56458,679,32,750.14,12,South,Plus,Card
+52,67085,559,19,793.76,24,East,Standard,Card
+58,96565,620,25,629.04,25,North,Standard,Card
+57,78952,573,40,585.05,25,West,Standard,Card
+59,60028,532,37,698.69,17,South,Standard,Digital Wallet
+,79022,612,31,755.60,13,East,Standard,Card
+62,32826,719,47,689.53,28,West,Standard,Card
+44,62133,628,,721.03,25,South,Plus,Card
+58,85008,598,22,568.17,23,West,Standard,Card
+61,68261,662,15,670.38,28,East,Plus,Card
+61,75226,707,41,902.36,23,North,Plus,Card
+49,86494,616,48,380.24,,North,Standard,Digital Wallet
+44,105784,572,17,704.94,14,East,Plus,Digital Wallet
+50,91308,703,22,565.52,30,West,Plus,Bank Transfer
+63,72964,621,25,625.04,21,West,Standard,Bank Transfer
+46,64544,595,22,410.71,25,South,Standard,Card
+47,67810,631,38,737.12,12,East,Enterprise,Card
+60,85401,521,29,677.50,22,North,Plus,Bank Transfer
+43,70601,610,54,419.37,19,East,Plus,Card
+58,72511,558,25,874.78,11,South,Plus,Card
+50,22000,622,16,781.16,17,South,Plus,Digital Wallet
+58,80691,604,41,736.16,10,North,Standard,Card
+35,54650,595,36,584.91,22,North,Plus,Card
+45,89918,656,43,741.80,20,West,Standard,Card
+47,47612,587,38,749.72,24,West,Standard,Card
+55,86971,535,26,637.50,11,South,Plus,Digital Wallet
+51,63282,636,,678.15,19,West,Standard,Digital Wallet
+41,74526,633,35,555.67,29,East,Standard,Bank Transfer
+37,,716,41,607.19,12,North,Standard,Bank Transfer
+55,33610,626,31,803.06,21,North,Plus,Digital Wallet
+48,71389,758,30,415.77,31,North,Standard,
+45,49668,654,36,571.92,8,North,Standard,Card
+50,68517,596,,717.03,9,East,Standard,Bank Transfer
+50,80866,621,11,,20,South,Standard,Card
+52,60827,628,41,519.11,14,North,,Card
+,58327,635,30,699.45,21,North,Standard,Bank Transfer
+59,81999,621,22,544.58,20,North,Standard,Bank Transfer
+34,36797,649,44,702.51,17,North,Plus,Card
+58,75958,629,43,529.49,9,North,Standard,Digital Wallet
+49,67864,624,18,585.93,13,North,Plus,Digital Wallet
+55,99011,598,24,676.00,18,North,Enterprise,Bank Transfer
+62,82496,593,36,431.96,23,North,Standard,Bank Transfer
+57,65823,757,32,428.66,8,West,Standard,Digital Wallet
+40,85656,665,25,632.34,19,South,Enterprise,Digital Wallet
+52,88145,603,25,787.17,16,South,Standard,Digital Wallet
+43,104918,675,22,487.17,22,North,Standard,Digital Wallet
+44,92502,577,28,403.14,25,West,Plus,Card
+54,84992,555,25,519.51,20,North,Plus,Card
+53,38452,607,1,542.43,17,West,Standard,Bank Transfer
+51,45948,597,38,861.63,16,South,Plus,Card
+52,58401,630,19,559.50,21,North,Standard,Card
+45,79878,631,24,554.15,17,East,Plus,Card
+54,53698,603,34,549.71,20,North,Standard,Card
+40,81686,509,39,455.84,21,South,Plus,Card
+45,95502,550,3,531.04,11,North,Standard,Card
+52,62019,601,26,630.97,13,East,Plus,Card
+51,65690,650,18,495.36,16,West,Enterprise,Card
+41,40644,681,26,729.69,19,North,Standard,Bank Transfer
+57,96475,646,7,576.36,2,West,Standard,Bank Transfer
+53,34637,616,37,679.57,25,North,Plus,Bank Transfer
+45,73820,620,26,832.87,19,East,Enterprise,Bank Transfer
+59,84319,643,28,670.31,18,North,Plus,Card
+32,64993,669,24,516.16,28,South,Plus,Bank Transfer
+56,62146,709,39,578.06,20,East,,Digital Wallet
+47,65204,654,38,839.92,30,South,Plus,Card
+35,80185,737,15,728.25,14,South,Plus,Card
+53,51849,541,60,375.22,,West,Plus,Bank Transfer
+42,92491,664,17,722.14,33,East,Standard,Card
+36,94065,625,33,619.24,13,North,,Bank Transfer
+47,77046,605,24,761.19,21,East,Plus,Card
+33,53264,526,34,811.30,20,East,Enterprise,Card
+51,94582,650,31,549.69,20,North,Standard,Bank Transfer
+56,66359,704,24,709.87,33,South,Plus,Card
+42,88403,573,38,567.76,21,West,Enterprise,Card
+49,51770,616,29,601.05,7,East,Enterprise,Digital Wallet
+56,62440,582,33,457.43,15,South,Plus,Card
+48,43733,573,21,617.39,19,South,Plus,Card
+47,53873,557,38,757.05,11,West,Standard,Bank Transfer
+56,111693,661,27,619.29,12,East,Plus,Card
+36,44965,671,41,779.23,21,North,Standard,Digital Wallet
+52,55299,623,1,621.65,7,South,Plus,Card
+47,57354,641,28,779.70,,North,Standard,Digital Wallet
+69,69494,489,15,593.95,8,North,Standard,Card
+55,87520,589,29,927.08,11,East,Enterprise,Digital Wallet
+42,74086,629,36,498.32,23,East,Standard,Digital Wallet
+49,56653,602,10,429.60,22,East,Plus,Card
+55,53090,532,40,468.37,16,South,Standard,Digital Wallet
+38,71349,526,10,854.39,13,East,Standard,Bank Transfer
+51,82969,677,25,814.17,16,North,Plus,Digital Wallet
+61,85159,668,17,690.15,16,South,Standard,Digital Wallet
+46,64853,593,15,658.25,21,East,Plus,Card
+60,72178,551,,438.26,22,South,Enterprise,Bank Transfer
+63,119790,585,25,680.97,18,West,Plus,Card
+57,75131,648,46,547.17,20,North,Plus,Digital Wallet
+50,95666,587,41,697.31,21,North,Standard,Digital Wallet
+46,39858,521,32,700.43,30,North,Enterprise,Bank Transfer
+54,101289,619,34,439.21,14,North,Standard,Card
+55,59716,678,14,509.16,17,North,Standard,Bank Transfer
+47,40552,586,45,698.95,23,South,Standard,Digital Wallet
+51,56774,701,20,575.56,16,West,Standard,Card
+45,91408,593,31,769.34,17,South,Plus,Digital Wallet
+40,99914,605,47,459.78,21,North,Enterprise,Digital Wallet
+64,96759,641,19,743.05,14,East,Standard,Card
+62,23853,686,19,599.29,19,East,Standard,Bank Transfer
+62,79445,672,15,591.08,17,North,Plus,Bank Transfer
+44,58545,613,46,676.27,21,North,Standard,Bank Transfer
+37,40928,707,39,688.44,18,South,Plus,Bank Transfer
+57,72119,661,28,246.00,22,North,Plus,Card
+56,57107,595,7,830.29,24,South,Plus,Bank Transfer
+44,70624,637,18,656.19,15,South,Enterprise,Card
+49,74912,534,26,503.20,21,West,Plus,Card
+46,57266,653,23,838.10,16,North,Enterprise,Card
+42,51983,614,1,682.54,18,South,Plus,Card
+50,92950,716,33,833.11,17,South,Enterprise,Card
+41,86823,670,29,677.24,22,South,Plus,Digital Wallet
+37,83737,728,28,477.13,6,South,Standard,Digital Wallet
+43,58138,688,38,814.09,23,North,Plus,Card
+58,78487,476,26,597.09,20,West,Standard,Digital Wallet
+61,84249,574,12,643.86,18,East,,Card
+57,98890,611,27,560.97,27,West,Standard,Bank Transfer
+44,32082,583,41,528.37,17,West,Enterprise,Card
+52,80642,556,34,529.13,16,East,Standard,Card
+54,80211,667,21,706.88,29,South,Standard,Card
+32,70889,524,25,745.10,17,East,Standard,Digital Wallet
+56,80232,704,37,619.16,9,East,Standard,Bank Transfer
+52,109296,601,40,653.02,6,North,Plus,Digital Wallet
+33,55763,611,22,830.35,12,East,Standard,Bank Transfer
+43,99211,587,1,558.15,20,North,Plus,Bank Transfer
+52,65866,584,25,734.94,11,North,Plus,Card
+54,56342,631,33,850.06,16,West,Standard,Card
+36,68468,651,23,382.30,23,West,Standard,Bank Transfer
+64,60547,640,30,800.33,19,West,Plus,Bank Transfer
+50,62154,667,14,525.52,18,West,Enterprise,Card
+43,59954,638,20,755.24,21,South,Plus,Card
+68,67033,587,11,575.78,7,South,Standard,Card
+59,32168,680,35,699.13,25,South,Plus,Bank Transfer

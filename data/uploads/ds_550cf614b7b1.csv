@@ -1,0 +1,501 @@
+customer_age,annual_income,credit_score,account_tenure_months,monthly_spend,transactions_per_month,region,subscription_tier,payment_method
+40,56485,669,31,352.35,17,West,Plus,Bank Transfer
+30,65689,657,18,523.59,13,East,Enterprise,Card
+31,82419,677,50,548.80,19,East,Enterprise,Bank Transfer
+32,53320,669,18,348.20,14,West,Standard,Digital Wallet
+19,57868,639,20,392.78,20,East,Plus,Digital Wallet
+37,,770,33,323.51,14,West,Standard,Digital Wallet
+27,43307,761,1,726.47,21,West,Plus,Bank Transfer
+35,77851,717,37,627.01,18,International,Enterprise,Bank Transfer
+34,61132,682,46,326.77,20,South,Standard,Card
+43,94270,709,9,418.15,24,International,Plus,Digital Wallet
+44,80862,760,17,433.02,23,International,Standard,Digital Wallet
+34,79636,720,21,425.77,13,South,Trial,Digital Wallet
+40,65303,636,4,404.43,23,West,Enterprise,Digital Wallet
+,86274,669,7,456.16,19,International,Trial,Bank Transfer
+45,59407,728,53,213.11,22,International,Trial,Card
+22,52244,702,35,443.84,11,North,Enterprise,Card
+26,58795,727,11,372.63,15,South,Trial,Digital Wallet
+33,51913,690,16,205.25,10,West,Enterprise,Digital Wallet
+25,75981,723,25,395.23,17,East,Standard,Card
+45,42689,715,21,466.59,10,East,Plus,Bank Transfer
+22,52354,678,49,401.38,20,East,Plus,Digital Wallet
+26,69508,678,20,458.66,14,North,Trial,Card
+38,90712,656,22,520.70,19,East,Enterprise,Bank Transfer
+43,83103,700,49,200.96,14,South,Plus,Digital Wallet
+39,79389,705,20,504.86,15,West,Enterprise,Bank Transfer
+27,79368,686,11,417.51,27,International,Trial,Digital Wallet
+26,80332,698,16,408.58,20,International,Trial,Digital Wallet
+47,64288,616,6,344.17,22,West,Trial,Digital Wallet
+19,50089,630,24,180.76,15,East,Enterprise,Card
+36,77632,705,26,475.78,19,West,Enterprise,Crypto Invoice
+33,,682,28,474.03,13,North,Enterprise,Digital Wallet
+44,32244,684,12,155.69,24,International,Enterprise,Digital Wallet
+36,80547,573,35,294.87,25,West,Trial,Digital Wallet
+45,55593,700,27,397.35,23,International,Plus,Digital Wallet
+22,78378,699,22,593.55,14,International,Plus,Crypto Invoice
+42,66269,649,21,495.40,22,South,Trial,Digital Wallet
+40,77776,702,24,535.95,24,East,Plus,Digital Wallet
+31,50179,715,31,359.16,11,West,Plus,Crypto Invoice
+51,70371,744,14,176.28,24,West,Enterprise,Card
+25,86321,642,16,327.21,12,International,Enterprise,Digital Wallet
+19,,731,33,359.10,14,West,Trial,
+48,78768,706,33,365.75,14,East,Enterprise,Bank Transfer
+39,79456,644,25,206.42,26,West,Plus,Digital Wallet
+56,96405,794,10,415.41,14,West,Enterprise,Bank Transfer
+25,77240,738,26,40.42,22,West,Plus,Digital Wallet
+30,61100,692,20,504.60,19,International,Plus,Bank Transfer
+38,67052,717,35,626.71,16,West,Standard,Digital Wallet
+22,72701,778,20,327.71,16,International,Standard,Digital Wallet
+30,22000,682,23,381.30,23,West,Enterprise,Card
+43,99369,773,27,336.51,17,East,Trial,Bank Transfer
+21,76779,708,29,567.91,17,West,Plus,Digital Wallet
+53,89811,709,35,639.97,15,West,Standard,Bank Transfer
+21,72820,632,15,285.49,26,West,Plus,Digital Wallet
+39,60005,694,15,262.46,,West,Enterprise,Digital Wallet
+29,92437,788,24,609.89,29,International,Standard,Crypto Invoice
+31,92035,724,47,489.52,20,West,Plus,Digital Wallet
+35,55413,729,24,437.39,17,International,Enterprise,Digital Wallet
+41,24651,643,50,432.58,12,West,Trial,Card
+18,52506,666,39,335.20,15,International,Enterprise,Card
+57,96358,736,36,245.52,12,North,Standard,Card
+39,49834,701,29,494.88,15,North,Standard,Digital Wallet
+31,86068,752,38,346.35,16,East,Enterprise,Card
+44,57479,703,44,296.37,19,International,Trial,Digital Wallet
+35,78565,706,21,442.27,14,North,Trial,Card
+18,73340,729,41,318.83,14,North,Standard,Crypto Invoice
+26,66810,712,33,366.18,22,West,Trial,Digital Wallet
+43,61681,690,40,682.21,19,East,Plus,Bank Transfer
+24,68394,699,48,371.67,17,West,Standard,Bank Transfer
+29,68203,682,32,448.45,5,East,Standard,Bank Transfer
+38,31606,714,21,514.15,29,International,Trial,Digital Wallet
+39,70160,704,45,332.70,25,South,Trial,Card
+38,81458,735,34,553.46,7,East,Standard,Digital Wallet
+55,38327,686,3,517.86,18,North,Enterprise,Digital Wallet
+25,88855,792,29,657.70,21,West,Trial,Bank Transfer
+41,74306,738,30,331.06,9,International,Standard,Digital Wallet
+36,63815,656,50,311.40,13,International,Standard,Digital Wallet
+34,63266,,31,428.75,24,West,Enterprise,Digital Wallet
+29,75111,671,30,605.98,23,West,Plus,Digital Wallet
+33,59302,722,25,523.84,11,West,Standard,Card
+26,65503,687,22,258.43,9,South,Standard,Card
+41,61084,769,30,467.48,20,,,Crypto Invoice
+51,57027,637,3,435.89,26,West,Enterprise,Digital Wallet
+,59991,777,22,217.66,10,International,Trial,Crypto Invoice
+29,41299,716,1,353.27,21,West,Enterprise,Bank Transfer
+18,77399,689,25,537.48,15,South,Plus,Digital Wallet
+34,84926,786,9,471.27,19,South,Plus,Card
+24,65798,733,36,418.26,19,East,Standard,Card
+25,83491,691,12,404.52,14,East,Enterprise,Digital Wallet
+25,73766,690,34,476.26,25,South,Standard,Bank Transfer
+61,,668,6,339.18,9,East,Standard,Digital Wallet
+41,108235,707,43,453.75,19,West,Trial,Digital Wallet
+44,68411,719,27,514.31,28,North,Trial,Digital Wallet
+44,77706,674,31,608.42,14,South,Enterprise,Bank Transfer
+44,62365,627,26,157.53,21,North,Enterprise,Crypto Invoice
+33,87272,615,49,345.16,24,West,Plus,Bank Transfer
+35,77289,657,14,463.30,10,West,Plus,Digital Wallet
+45,34201,659,,282.30,16,West,Standard,Digital Wallet
+32,52919,697,31,324.50,26,International,Enterprise,Digital Wallet
+40,58461,713,31,364.76,20,West,Standard,Digital Wallet
+19,83131,783,28,246.06,29,North,Enterprise,Digital Wallet
+42,80009,691,14,409.16,15,International,Trial,Bank Transfer
+31,46413,705,25,469.34,29,East,Standard,Digital Wallet
+25,114947,663,36,452.24,13,East,Enterprise,Bank Transfer
+18,79595,698,21,646.58,26,West,Enterprise,Digital Wallet
+30,82919,646,17,663.06,21,East,Enterprise,Bank Transfer
+32,40821,644,39,492.10,16,North,Enterprise,Digital Wallet
+29,99868,736,45,358.67,2,International,Trial,Digital Wallet
+37,70579,692,31,390.90,10,International,Plus,Crypto Invoice
+38,97814,715,24,454.27,17,International,Plus,Card
+26,90894,622,24,404.01,15,South,Trial,Digital Wallet
+31,61918,704,32,445.62,16,North,Trial,Crypto Invoice
+37,92108,785,19,452.00,20,West,Enterprise,Digital Wallet
+43,,699,16,505.43,18,South,Plus,Digital Wallet
+41,69611,684,30,602.36,22,International,Enterprise,Digital Wallet
+40,81902,729,29,377.91,23,International,Enterprise,Digital Wallet
+61,49148,755,30,437.56,18,International,Enterprise,Digital Wallet
+37,49627,641,30,596.13,24,West,Enterprise,Crypto Invoice
+37,65879,676,36,353.43,14,North,Enterprise,Digital Wallet
+29,58103,621,39,500.22,17,West,Standard,Card
+50,66101,705,8,352.53,27,West,Plus,Crypto Invoice
+49,68181,655,22,648.07,15,International,Enterprise,Card
+33,63197,714,5,400.61,11,East,Standard,Card
+40,59286,762,41,475.76,26,International,Plus,Digital Wallet
+39,74200,610,39,510.14,13,International,Plus,Card
+25,85401,738,23,189.20,11,East,Standard,Digital Wallet
+18,100159,679,7,335.61,25,International,Enterprise,Digital Wallet
+31,78016,813,28,596.48,26,East,Plus,Bank Transfer
+38,72301,644,37,321.81,22,,Standard,Bank Transfer
+44,61648,688,40,247.11,14,West,Enterprise,Digital Wallet
+54,,723,23,380.00,14,South,Enterprise,Crypto Invoice
+43,69333,572,36,463.75,14,,Enterprise,Card
+33,71071,680,25,364.19,9,West,Plus,Digital Wallet
+35,57866,650,40,468.63,13,North,Enterprise,Bank Transfer
+31,45547,725,30,318.95,14,East,Standard,Digital Wallet
+50,65647,515,21,427.56,25,South,Standard,Card
+30,63441,698,35,371.93,12,North,Plus,Digital Wallet
+53,70218,652,45,328.29,18,West,Enterprise,Digital Wallet
+32,82322,682,32,351.24,14,South,Plus,Digital Wallet
+27,61450,668,1,397.54,15,West,Enterprise,Digital Wallet
+37,68635,672,23,344.92,13,South,Plus,Digital Wallet
+44,60289,674,34,656.94,15,East,Trial,Bank Transfer
+39,71136,712,20,473.86,13,West,Enterprise,Card
+37,56491,741,32,351.57,23,West,Enterprise,Bank Transfer
+57,71439,764,18,152.86,22,East,Enterprise,Bank Transfer
+18,54180,641,39,416.10,19,South,Trial,Digital Wallet
+46,64333,582,12,323.94,22,East,Trial,
+32,44303,670,32,374.40,12,International,Enterprise,Digital Wallet
+,66194,623,36,329.74,12,International,Standard,Digital Wallet
+40,,739,7,316.12,19,West,Standard,Bank Transfer
+25,80220,643,26,327.70,19,International,Standard,Bank Transfer
+26,68712,685,23,537.56,13,North,Trial,Digital Wallet
+29,46650,694,32,344.73,32,,Standard,Card
+32,91096,679,28,542.41,11,West,Standard,Digital Wallet
+37,80391,727,25,450.16,11,International,Enterprise,Digital Wallet
+30,46784,692,30,586.93,12,,Plus,
+31,71559,644,22,363.68,17,International,Trial,Bank Transfer
+47,76986,664,36,498.67,15,International,,Digital Wallet
+37,70463,659,21,237.74,28,West,Plus,Bank Transfer
+35,64572,652,43,460.98,10,,Standard,Digital Wallet
+43,82830,813,18,414.70,15,International,Enterprise,Card
+27,76883,718,,420.36,16,East,Enterprise,Bank Transfer
+44,95205,691,28,350.77,13,East,Enterprise,Card
+36,72816,732,25,235.38,21,West,Enterprise,Card
+43,36389,734,37,444.80,19,North,Enterprise,Card
+64,75500,814,38,382.37,20,East,Enterprise,Crypto Invoice
+38,73114,652,22,511.00,35,International,Trial,Bank Transfer
+29,73654,789,28,441.92,19,South,Trial,Card
+47,45001,643,47,246.43,29,East,Enterprise,Crypto Invoice
+34,38714,732,15,325.88,16,West,Trial,Digital Wallet
+35,106191,731,21,552.26,14,International,Trial,Bank Transfer
+31,56330,730,9,390.07,20,West,Standard,Digital Wallet
+45,88693,668,8,442.86,4,West,Plus,Card
+21,73471,752,8,493.62,23,International,,Bank Transfer
+39,59864,644,22,530.61,22,International,Plus,Digital Wallet
+41,69278,651,32,327.82,20,West,Plus,Crypto Invoice
+51,,684,34,324.60,15,International,Enterprise,Digital Wallet
+35,44706,667,14,387.87,13,International,Trial,Digital Wallet
+62,87176,712,16,152.02,25,South,Plus,Digital Wallet
+34,53357,745,13,274.04,18,North,Plus,Card
+50,56792,668,20,475.24,14,West,Trial,Digital Wallet
+23,63729,720,35,435.92,19,International,Enterprise,Digital Wallet
+41,62308,772,36,332.75,10,International,Enterprise,Digital Wallet
+33,78348,695,29,110.72,9,West,Plus,Crypto Invoice
+32,83128,690,39,497.50,14,South,Trial,Crypto Invoice
+39,39812,694,30,286.69,13,International,Standard,Digital Wallet
+52,61734,621,18,386.39,24,International,Plus,Digital Wallet
+48,83445,687,31,156.41,16,International,Plus,Digital Wallet
+28,63961,738,31,623.51,23,South,Standard,Digital Wallet
+34,67190,833,42,375.01,19,West,Standard,Bank Transfer
+36,40951,620,36,489.29,14,West,Enterprise,Card
+27,65307,821,12,338.44,23,East,Standard,Digital Wallet
+39,107416,647,22,473.92,24,West,Standard,Digital Wallet
+47,87923,644,2,365.14,15,East,Plus,Digital Wallet
+40,83834,719,11,164.49,14,East,Plus,Digital Wallet
+31,100381,714,11,498.44,12,West,Trial,Crypto Invoice
+35,45515,,26,504.57,16,West,Enterprise,Card
+34,102142,755,23,325.90,15,East,Enterprise,Card
+36,87436,770,44,391.19,22,West,Plus,
+41,43952,666,9,340.55,19,West,Plus,Digital Wallet
+23,78309,748,28,274.75,19,West,Standard,Crypto Invoice
+35,84452,773,34,564.79,25,International,Enterprise,Digital Wallet
+32,50442,785,21,497.26,19,North,Standard,Digital Wallet
+29,79287,589,57,138.81,20,International,Trial,Card
+48,67638,717,44,503.92,24,East,Enterprise,Bank Transfer
+33,77079,740,27,396.12,18,East,Enterprise,Digital Wallet
+47,53985,674,25,471.27,27,East,Plus,Digital Wallet
+31,40123,653,29,,11,North,Trial,Digital Wallet
+27,72430,749,29,482.31,16,West,Enterprise,Card
+31,48300,661,28,384.67,13,West,Enterprise,Digital Wallet
+21,62178,632,22,465.44,15,West,Enterprise,Bank Transfer
+47,58640,787,23,382.55,19,East,Trial,Card
+39,117177,627,26,170.25,15,North,Plus,Bank Transfer
+42,75959,576,23,,14,International,Trial,Bank Transfer
+28,54043,771,25,602.52,17,International,Enterprise,Bank Transfer
+50,57515,782,32,569.51,23,South,Standard,Digital Wallet
+33,47533,730,53,319.37,23,East,Enterprise,Digital Wallet
+28,57883,623,44,466.40,17,West,Plus,Crypto Invoice
+40,54250,720,19,372.41,31,West,Enterprise,Digital Wallet
+40,79698,689,27,442.49,6,West,Trial,Digital Wallet
+31,69396,681,18,308.57,17,West,Standard,Bank Transfer
+37,55425,728,37,350.10,8,West,Standard,Digital Wallet
+33,56873,748,9,522.80,23,West,Trial,Digital Wallet
+41,64443,683,27,132.49,17,International,Trial,Card
+23,60874,699,15,297.98,23,International,Standard,Card
+29,88808,738,3,537.59,17,South,Trial,Digital Wallet
+30,78398,688,20,444.22,26,,Trial,Digital Wallet
+38,71454,786,24,519.71,29,East,Standard,Digital Wallet
+27,104025,605,12,315.85,23,West,,Digital Wallet
+39,54012,750,25,484.30,22,West,Standard,Bank Transfer
+31,40407,678,11,661.95,12,North,Plus,Card
+35,25629,722,31,517.23,23,East,Enterprise,Digital Wallet
+46,58522,668,50,321.85,19,West,Plus,Card
+34,55689,647,25,129.00,14,North,Trial,Bank Transfer
+40,84641,679,44,216.80,21,International,Trial,Crypto Invoice
+49,65683,612,37,432.22,19,West,Enterprise,Bank Transfer
+60,49746,580,25,429.11,19,International,Standard,Digital Wallet
+39,69301,706,23,,28,North,Trial,Digital Wallet
+26,77279,617,26,455.70,20,South,Plus,Digital Wallet
+18,62622,750,32,349.23,26,West,Plus,Bank Transfer
+38,69886,751,30,446.39,23,West,Enterprise,Digital Wallet
+40,90156,771,51,523.03,23,South,Plus,Digital Wallet
+50,65477,691,30,300.34,28,East,Plus,Digital Wallet
+45,78981,652,15,797.80,8,South,Enterprise,Digital Wallet
+55,37324,661,41,543.04,5,International,Plus,Digital Wallet
+30,73421,,3,421.92,11,International,Standard,Card
+42,51223,744,26,299.57,17,International,Enterprise,Bank Transfer
+29,52682,540,33,497.37,4,International,Enterprise,Crypto Invoice
+37,93034,720,31,393.68,20,International,Enterprise,Card
+46,69008,724,32,494.02,14,West,,Bank Transfer
+,32905,748,19,321.81,30,North,Enterprise,Card
+39,69176,674,43,536.44,4,International,Plus,Bank Transfer
+33,76933,805,16,563.62,9,International,Enterprise,Bank Transfer
+39,36636,703,27,354.86,20,West,Enterprise,Bank Transfer
+30,89479,642,34,443.77,16,International,Enterprise,Digital Wallet
+38,92589,660,12,341.76,13,International,Standard,Digital Wallet
+42,80635,746,39,390.60,14,South,Standard,Crypto Invoice
+42,97726,609,16,515.54,14,West,Trial,Digital Wallet
+43,35607,653,47,473.12,19,West,Plus,Crypto Invoice
+39,88555,715,32,533.99,21,International,Enterprise,Card
+39,49318,725,1,425.43,19,International,Enterprise,Digital Wallet
+40,48266,750,23,367.45,13,,Trial,Bank Transfer
+25,77508,732,26,536.27,31,East,Enterprise,Digital Wallet
+36,72434,719,27,254.27,20,International,Enterprise,Crypto Invoice
+41,22085,691,22,443.41,18,International,Standard,Digital Wallet
+54,80167,687,36,146.61,23,South,Enterprise,Digital Wallet
+38,82729,683,45,359.39,11,West,Enterprise,Digital Wallet
+29,49719,614,41,324.78,14,East,Trial,Card
+26,69965,642,1,499.40,17,East,Trial,Digital Wallet
+46,73634,685,10,351.63,14,West,Plus,Bank Transfer
+49,71556,726,15,260.39,19,West,Trial,Card
+30,86336,685,11,484.76,16,West,Standard,Digital Wallet
+39,35446,757,53,629.31,18,,Plus,Crypto Invoice
+40,56236,748,34,223.81,4,South,Enterprise,Digital Wallet
+37,74587,695,33,623.64,24,International,Standard,Digital Wallet
+27,83474,762,16,391.21,22,North,Standard,Card
+29,100875,731,44,450.80,27,West,Enterprise,Crypto Invoice
+22,43377,752,11,230.34,27,West,Plus,Digital Wallet
+35,57169,714,9,130.92,23,South,Enterprise,Digital Wallet
+20,71562,637,63,487.67,21,East,Trial,Bank Transfer
+24,56419,680,18,370.89,18,South,Enterprise,Digital Wallet
+23,73058,641,29,575.55,14,International,Trial,Digital Wallet
+45,79698,737,23,237.77,14,East,Enterprise,Bank Transfer
+51,61171,661,27,468.60,20,International,Enterprise,Card
+36,81628,683,22,345.33,15,South,Standard,Digital Wallet
+41,126236,663,15,627.19,15,West,Plus,Digital Wallet
+57,68431,744,1,480.01,18,International,Trial,Crypto Invoice
+22,110144,711,22,299.19,13,International,Plus,Digital Wallet
+36,78308,654,17,438.94,29,North,Plus,Card
+37,55387,739,34,392.76,21,South,Plus,Bank Transfer
+20,24953,721,32,350.49,15,West,Enterprise,Digital Wallet
+39,51909,684,32,490.15,25,South,Enterprise,Digital Wallet
+20,71350,738,38,258.17,13,International,Plus,Bank Transfer
+39,66357,675,18,,19,International,Standard,Digital Wallet
+35,38209,698,44,387.98,26,West,Enterprise,Card
+29,61281,669,23,574.49,15,International,Enterprise,Digital Wallet
+42,83562,701,23,397.20,14,West,Trial,Crypto Invoice
+34,65317,711,22,674.15,29,South,Plus,Digital Wallet
+48,77563,789,40,433.02,16,South,Enterprise,Crypto Invoice
+37,86493,747,52,317.76,10,West,Enterprise,Digital Wallet
+20,78263,686,15,480.32,25,West,Enterprise,Bank Transfer
+34,79153,667,,327.80,26,East,Plus,Digital Wallet
+,73316,616,13,420.17,24,South,Plus,Card
+40,61483,714,34,334.71,16,South,Enterprise,Digital Wallet
+24,50417,739,19,280.67,25,West,Trial,Crypto Invoice
+28,76244,591,18,369.01,14,West,Enterprise,Digital Wallet
+30,56102,714,17,234.77,25,East,Enterprise,Card
+42,56701,684,28,458.94,26,International,Standard,Bank Transfer
+45,51997,743,44,,15,West,Enterprise,Digital Wallet
+45,63778,615,44,490.57,23,International,Plus,Crypto Invoice
+34,46206,720,21,384.41,13,International,Trial,Digital Wallet
+29,49775,766,18,283.89,19,South,Standard,Bank Transfer
+55,67514,706,14,449.15,14,North,Standard,Digital Wallet
+29,38523,735,23,477.72,14,South,Trial,Bank Transfer
+47,58233,666,25,577.33,19,East,Trial,Digital Wallet
+30,80859,706,14,524.33,23,East,Plus,Digital Wallet
+33,52465,,13,575.22,12,West,Plus,Bank Transfer
+30,24182,756,45,245.64,5,West,Standard,Card
+52,102019,751,15,505.55,23,International,Plus,Card
+31,96973,757,17,450.02,28,West,Standard,Card
+36,80915,564,24,379.65,15,East,Standard,Digital Wallet
+35,53270,680,24,346.53,21,West,Standard,Bank Transfer
+39,66941,685,14,481.87,28,East,Enterprise,Crypto Invoice
+38,86714,607,39,374.53,16,International,Enterprise,Bank Transfer
+38,61141,618,28,433.64,18,South,Enterprise,Digital Wallet
+44,50831,631,38,621.90,14,North,Standard,Digital Wallet
+37,74120,710,37,170.57,21,East,Standard,Card
+20,78399,805,35,571.74,17,South,Enterprise,Card
+26,71507,598,2,308.42,23,North,Enterprise,Bank Transfer
+45,44807,615,32,330.00,17,West,Enterprise,Digital Wallet
+26,74375,602,25,403.85,13,South,Trial,Bank Transfer
+39,77291,689,39,495.70,24,North,Standard,Bank Transfer
+42,78899,693,35,431.11,23,International,Standard,Card
+39,74162,615,16,541.45,23,West,Trial,Digital Wallet
+47,61892,729,24,436.27,18,East,Enterprise,Crypto Invoice
+22,85175,645,29,379.51,8,West,Plus,Card
+43,67825,636,39,250.10,24,South,Trial,Crypto Invoice
+,52719,612,33,343.17,22,East,Enterprise,Digital Wallet
+18,79183,705,22,367.40,21,International,Trial,Card
+43,90519,788,31,307.81,21,International,Standard,Digital Wallet
+50,75825,616,23,398.44,20,West,Standard,Digital Wallet
+28,83490,703,13,340.51,18,East,Enterprise,Card
+48,35282,738,38,411.59,13,International,Trial,Bank Transfer
+43,58980,682,16,614.59,26,West,Plus,Bank Transfer
+26,72000,749,31,390.69,15,International,Plus,Crypto Invoice
+38,70874,702,,482.97,6,North,Plus,Digital Wallet
+43,48172,805,22,319.84,28,International,Trial,Digital Wallet
+33,92202,688,27,505.97,27,West,Enterprise,Card
+34,80664,661,35,472.22,21,North,Plus,Bank Transfer
+29,60949,733,47,322.96,11,North,Standard,Card
+52,,718,51,383.55,13,East,Trial,Digital Wallet
+42,82463,671,32,413.26,26,West,Standard,Digital Wallet
+43,48969,596,32,392.41,21,International,Trial,Digital Wallet
+47,96005,753,31,681.79,23,West,Trial,Card
+21,68559,695,35,281.73,27,West,Plus,Card
+30,30913,639,23,405.30,18,North,Enterprise,Digital Wallet
+34,88427,719,27,315.48,17,North,Trial,Bank Transfer
+28,57450,740,55,513.78,14,West,Standard,Bank Transfer
+39,44952,644,20,652.83,12,International,Trial,Digital Wallet
+37,28502,724,36,228.65,25,South,Plus,Card
+28,101360,698,13,430.78,5,North,Enterprise,Digital Wallet
+34,62792,676,21,385.13,11,International,Trial,Bank Transfer
+31,61879,742,4,527.77,29,North,Standard,Crypto Invoice
+46,59722,708,33,337.35,13,West,Enterprise,Digital Wallet
+39,90123,688,9,366.61,13,West,,Card
+24,70204,652,31,415.39,5,West,Standard,Digital Wallet
+26,92206,724,28,408.80,14,East,Trial,Card
+25,83114,683,12,596.00,10,East,Trial,Bank Transfer
+29,73592,650,20,162.23,26,North,Plus,Digital Wallet
+36,74145,787,35,507.61,24,International,Standard,Digital Wallet
+30,52309,641,35,414.08,,West,Trial,Digital Wallet
+31,62661,721,30,353.55,30,North,Plus,Bank Transfer
+31,97769,752,23,647.32,17,International,Trial,Card
+38,53753,785,43,355.34,17,International,Standard,Bank Transfer
+43,89676,680,23,252.31,23,North,Standard,Crypto Invoice
+56,69066,777,31,474.94,17,West,Standard,Card
+26,51815,717,38,392.50,19,West,Trial,Digital Wallet
+30,48321,665,50,,18,International,Enterprise,Digital Wallet
+44,78623,693,19,383.48,13,East,Enterprise,Digital Wallet
+40,61188,726,,475.21,26,South,Enterprise,Digital Wallet
+42,46896,646,46,432.13,33,East,Enterprise,Crypto Invoice
+36,85425,634,19,303.69,16,West,Standard,Digital Wallet
+41,83105,747,32,486.20,10,North,Plus,Digital Wallet
+42,67438,713,45,512.60,19,West,Enterprise,Digital Wallet
+44,55900,766,40,249.22,9,West,Standard,Bank Transfer
+36,79745,689,27,474.76,19,West,Standard,Card
+47,114783,663,23,543.10,19,South,Trial,Card
+34,68751,771,17,433.56,19,West,Enterprise,Digital Wallet
+41,81632,690,33,397.51,18,West,Plus,Card
+36,87616,604,25,453.39,21,East,Trial,Card
+36,56381,689,48,287.06,17,West,Trial,Card
+35,38397,717,13,545.04,19,West,Trial,Digital Wallet
+50,62867,743,39,429.64,13,West,Plus,Bank Transfer
+29,84162,749,16,640.76,20,North,Standard,Bank Transfer
+27,39288,685,,342.20,35,North,Plus,Digital Wallet
+27,50906,643,,552.95,28,South,Enterprise,Bank Transfer
+29,96068,775,31,324.22,20,International,Enterprise,Card
+41,40493,691,5,467.60,13,East,,Crypto Invoice
+25,75309,717,47,421.38,24,West,Trial,Digital Wallet
+35,63568,654,9,217.00,30,South,Standard,Digital Wallet
+41,63724,818,15,375.40,14,West,Standard,Bank Transfer
+61,61110,696,38,528.53,14,South,Plus,Crypto Invoice
+37,65304,838,34,575.53,16,West,Enterprise,Digital Wallet
+44,53666,746,36,537.44,24,West,Trial,Digital Wallet
+35,39122,720,32,356.83,15,West,Trial,Card
+27,42817,696,30,464.84,16,North,Trial,Digital Wallet
+41,29879,719,3,515.35,26,South,Enterprise,Bank Transfer
+42,103045,804,34,471.83,18,South,Trial,Crypto Invoice
+34,89313,707,21,290.97,20,East,Trial,Digital Wallet
+,92269,563,46,383.99,28,West,Plus,Digital Wallet
+28,55917,759,20,416.13,6,South,Enterprise,Digital Wallet
+39,46883,781,7,179.41,34,,Standard,Digital Wallet
+34,41606,701,33,402.27,18,North,Enterprise,
+44,77180,655,9,366.73,15,International,Trial,Digital Wallet
+37,60372,829,33,655.61,18,North,Plus,Digital Wallet
+34,98397,699,22,311.75,21,East,Plus,Card
+28,60509,643,19,274.12,19,East,Enterprise,Digital Wallet
+44,87581,685,39,403.94,24,South,Plus,Digital Wallet
+48,72364,593,23,368.96,23,North,Trial,Card
+41,74778,729,53,255.14,12,South,Trial,Digital Wallet
+38,51341,719,34,421.19,25,North,Standard,Bank Transfer
+48,113651,780,43,274.56,25,International,Enterprise,Digital Wallet
+32,95931,671,36,388.67,10,West,Trial,Card
+29,62931,645,28,384.62,27,,Standard,Card
+39,55970,,21,369.47,19,South,Plus,Bank Transfer
+22,24381,723,34,599.36,16,West,Trial,Digital Wallet
+33,61382,669,35,516.57,20,North,Plus,Bank Transfer
+49,83272,631,19,282.16,20,International,Standard,Bank Transfer
+27,80182,725,29,383.73,16,South,Enterprise,Digital Wallet
+25,74675,672,35,465.92,14,North,Standard,Digital Wallet
+41,74508,594,13,458.70,21,West,Trial,Digital Wallet
+37,88920,712,40,423.76,24,West,Trial,Crypto Invoice
+43,65652,671,29,569.79,8,International,Enterprise,Digital Wallet
+37,84551,600,41,440.37,18,East,Plus,Digital Wallet
+37,48570,674,21,501.65,21,North,Plus,Digital Wallet
+,62690,783,15,372.19,8,West,Plus,Bank Transfer
+28,73746,690,45,561.95,17,International,Standard,Digital Wallet
+30,85053,707,12,136.37,14,International,Plus,
+43,79187,756,25,688.25,19,West,Standard,Bank Transfer
+29,86510,647,16,242.41,20,International,Enterprise,
+26,66421,711,33,326.02,3,North,Trial,Digital Wallet
+25,103900,814,45,367.61,8,International,Enterprise,Bank Transfer
+29,88224,733,31,252.33,14,South,Enterprise,Card
+27,52869,722,52,439.32,20,West,Enterprise,Digital Wallet
+,90624,720,12,252.05,9,West,Trial,Bank Transfer
+21,47689,734,25,322.74,20,West,Plus,Digital Wallet
+32,95500,754,29,234.11,21,,Plus,Bank Transfer
+31,91763,642,31,442.99,18,International,Standard,Digital Wallet
+18,82108,715,38,361.45,17,International,Trial,Card
+25,50202,713,23,233.88,16,North,Standard,Digital Wallet
+52,48167,679,35,560.40,9,West,Enterprise,Digital Wallet
+31,56208,702,25,572.24,11,North,Enterprise,Bank Transfer
+35,83183,753,26,289.00,16,South,,Card
+43,86408,703,9,549.98,8,North,Standard,Card
+35,101083,654,6,392.51,21,South,Standard,Card
+44,77962,611,29,488.63,26,International,Trial,Card
+18,63852,689,34,390.24,25,West,Plus,Card
+50,80791,770,48,332.93,19,East,Enterprise,Digital Wallet
+22,64568,702,34,228.44,14,International,Trial,Crypto Invoice
+30,60969,711,17,352.62,19,East,Enterprise,Card
+47,93243,665,49,220.09,21,North,Standard,Digital Wallet
+26,64199,749,47,442.22,15,South,Trial,Digital Wallet
+23,85703,685,32,599.88,20,North,Trial,Digital Wallet
+33,66586,612,22,239.72,19,North,Enterprise,Digital Wallet
+36,99871,674,21,495.08,20,South,Enterprise,Card
+25,54519,709,36,512.20,30,International,Trial,Bank Transfer
+29,63660,657,50,612.62,21,South,Enterprise,Bank Transfer
+30,61488,672,28,335.42,25,International,Enterprise,Digital Wallet
+29,69100,736,42,411.26,12,International,Plus,Digital Wallet
+41,104098,850,21,381.27,22,North,Standard,Crypto Invoice
+27,75445,669,35,592.50,1,West,Plus,Digital Wallet
+41,54274,653,43,326.65,23,International,Standard,Digital Wallet
+20,43307,712,21,382.53,14,International,Standard,Digital Wallet
+37,82062,,21,290.78,17,International,Plus,Digital Wallet
+42,65200,654,31,434.85,17,South,Enterprise,Digital Wallet
+35,54829,624,27,352.27,22,South,Plus,Bank Transfer
+26,83392,633,5,320.90,21,South,Plus,Digital Wallet
+46,67033,714,29,319.93,24,International,Enterprise,Bank Transfer
+29,73002,662,13,336.01,20,East,Plus,Digital Wallet
+40,32924,717,22,298.50,19,West,Enterprise,Digital Wallet
+36,47918,620,22,433.46,22,West,Enterprise,Digital Wallet
+37,68589,623,39,363.80,23,International,Plus,Bank Transfer
+41,90312,,8,311.39,4,North,Plus,Bank Transfer
+32,93851,673,39,491.88,13,East,Enterprise,Digital Wallet
+32,81890,784,21,,8,East,Standard,Digital Wallet
+47,83960,702,17,426.32,30,International,Standard,Card
+42,51300,637,9,492.31,10,International,Plus,Digital Wallet
+38,51285,755,18,421.65,11,West,Plus,Card
+44,41709,700,28,480.35,28,International,Standard,Digital Wallet
+43,80824,779,25,495.32,,West,Plus,Crypto Invoice
+40,78456,744,22,315.35,16,International,Enterprise,Digital Wallet
+39,56396,781,44,184.18,22,East,Enterprise,Digital Wallet
+55,107778,703,23,403.66,27,West,Enterprise,Digital Wallet
+39,52673,610,20,576.08,19,International,Enterprise,Digital Wallet
+53,43220,751,37,420.19,21,West,Trial,Digital Wallet
+34,61489,711,28,394.21,14,International,Standard,Digital Wallet
+41,65471,714,44,479.79,22,International,Plus,Bank Transfer
+48,75822,679,38,365.57,,West,Enterprise,Card
+40,71228,623,26,408.02,18,International,Trial,Digital Wallet
+35,61927,588,29,329.71,22,North,Plus,Card
+29,59844,750,25,503.77,15,East,Plus,Bank Transfer
